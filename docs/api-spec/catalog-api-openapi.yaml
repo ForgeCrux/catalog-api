@@ -1,0 +1,20 @@
+openapi: 3.0.3
+info:
+  title: Catalog API
+  version: 1.0.0
+servers:
+- url: https://api.example.com
+paths:
+  /catalog/v1/products:
+    get:
+      responses:
+        "200":
+          description: OK
+      x-accepts: application/json
+    post:
+      responses:
+        "201":
+          description: Created
+      x-accepts: application/json
+components:
+  schemas: {}

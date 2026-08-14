@@ -1,0 +1,7 @@
+{
+  "artifactId" : "catalog-api",
+  "status" : "SKIPPED",
+  "message" : "mockOptions.microserviceId and mockOptions.userEmail are required",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-08-14T12:22:00.058686087Z"
+}
