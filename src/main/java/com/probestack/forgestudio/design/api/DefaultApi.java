@@ -18,7 +18,7 @@ import jakarta.validation.constraints.*;
 import java.util.Optional;
 import jakarta.annotation.Generated;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-08-14T12:21:57.856233252Z[GMT]")@Validated
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-08-14T12:46:28.455170451Z[GMT]")@Validated
 @Tag(name = "Default", description = "the Default API")
 public interface DefaultApi {
 
